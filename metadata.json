@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Transformer",
+  "description": "An AI-powered photo transformation app that allows users to upload a photo and apply various realistic styles while preserving their facial identity, using the Gemini API.",
+  "requestFramePermissions": []
+}
